@@ -1,3 +1,9 @@
+# 提示词优化 1.4.4 彩色图标统一
+
+独立插件 `com.snow.prompt-optimizer` 版本升至 `1.4.4`。不是宿主更新；不自动安装。
+
+- **彩色图标统一**：`panels[0].icon` 从 `lucide:WandSparkles` 切换为 `assets/icon.svg`，使面板标签页与输入栏入口统一显示全彩图标。
+
 # 提示词优化 1.4.3 主题令牌对齐与界面精简
 
 独立插件 `com.snow.prompt-optimizer` 版本升至 `1.4.3`。不是宿主更新；不自动安装。
