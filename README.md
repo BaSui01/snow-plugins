@@ -23,7 +23,7 @@
 | <img src="plugins/docker-tools/assets/icon.svg" width="18" height="18" alt=""> [Docker](plugins/docker-tools/README.md) | MCP 工具 | `com.snow.docker-tools` | `0.1.0` | [docker-tools/v0.1.0](https://github.com/BaSui01/snow-plugins/releases/tag/docker-tools/v0.1.0 "Docker v0.1.0 安装包") | Snow App `0.5.12` |
 | <img src="plugins/ffmpeg-tools/assets/icon.svg" width="18" height="18" alt=""> [FFmpeg 媒体工具](plugins/ffmpeg-tools/README.md) | MCP 工具 + Skill | `com.snow.ffmpeg-tools` | `0.3.1` | [ffmpeg-tools/v0.3.1](https://github.com/BaSui01/snow-plugins/releases/tag/ffmpeg-tools/v0.3.1 "FFmpeg 媒体工具 v0.3.1 安装包") | 未声明（工具插件契约需宿主支持） |
 | <img src="plugins/external-tool-renderer/assets/icon.svg" width="18" height="18" alt=""> [工具画廊](plugins/external-tool-renderer/README.md) | 工具卡渲染器 | `com.snow.external-tool-renderer` | `0.3.4` | [external-tool-renderer/v0.3.4](https://github.com/BaSui01/snow-plugins/releases/tag/external-tool-renderer/v0.3.4 "工具画廊 v0.3.4 安装包") | Snow App `0.4.24` + 工具卡插槽 |
-| <img src="plugins/translator/assets/icon.svg" width="18" height="18" alt=""> [翻译助手](plugins/translator/README.md) | 面板 + 常驻钩子 | `com.snow.translator` | `0.1.0` | `translator/v0.1.0`（待发布） | Snow App `0.6.0` + `rendererHooks` |
+| <img src="plugins/translator/assets/icon.svg" width="18" height="18" alt=""> [翻译助手](plugins/translator/README.md) | 面板 + 常驻钩子 | `com.basui.translator` | `0.1.1` | `translator/v0.1.1` | Snow App `0.6.0` + `rendererHooks` |
 
 发行版本、标签与安装包按插件独立管理；历史统一预发行标签 `v1.1.0-preview.1` 不是各插件当前版本的下载入口。
 

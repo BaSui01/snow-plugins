@@ -1,6 +1,6 @@
-# Translator（翻译助手）0.1.0 首个发布版本
+# Translator（翻译助手）0.1.1 发布说明
 
-独立插件 `com.snow.translator` 首个正式版本 `0.1.0`，为 Snow App 提供原生内联翻译与右侧快速翻译面板。不是宿主更新；不自动安装。
+独立插件 `com.basui.translator` 版本 `0.1.1`（将插件 ID 从 `com.snow.translator` 调整为 `com.basui.translator` 以避免市场仓库 ID 冲突），为 Snow App 提供原生内联翻译与右侧快速翻译面板。不是宿主更新；不自动安装。
 
 ## 核心功能
 
