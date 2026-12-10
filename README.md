@@ -5,11 +5,11 @@
 <p align="center">
   <a href="https://github.com/BaSui01/snow-plugins/actions/workflows/ci.yml"><img src="https://github.com/BaSui01/snow-plugins/actions/workflows/ci.yml/badge.svg" alt="Plugin CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3da639.svg" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/plugins-6-38bdf8.svg" alt="6 个插件">
+  <img src="https://img.shields.io/badge/plugins-7-38bdf8.svg" alt="7 个插件">
   <img src="https://img.shields.io/badge/Snow%20App-0.4.16%2B-8b5cf6.svg" alt="Snow App 0.4.16+">
 </p>
 
-**Snow App 插件源码集合。** 六个插件分别覆盖提示词改写、GitHub 与 Docker 操作、FFmpeg 媒体处理、外部工具卡渲染和会话文件统计；每个插件拥有独立目录、唯一 ID、独立版本与 Release，可分别安装。
+**Snow App 插件源码集合。** 七个插件分别覆盖提示词改写、内联与面板翻译、GitHub 与 Docker 操作、FFmpeg 媒体处理、外部工具卡渲染和会话文件统计；每个插件拥有独立目录、唯一 ID、独立版本与 Release，可分别安装。
 
 本仓库是插件源码仓库，不是插件市场索引。**安装或更新插件不会更新 Snow App**，插件能力受宿主版本约束，详见[宿主兼容性](#宿主兼容性)。
 
@@ -23,6 +23,7 @@
 | <img src="plugins/docker-tools/assets/icon.svg" width="18" height="18" alt=""> [Docker](plugins/docker-tools/README.md) | MCP 工具 | `com.snow.docker-tools` | `0.1.0` | [docker-tools/v0.1.0](https://github.com/BaSui01/snow-plugins/releases/tag/docker-tools/v0.1.0 "Docker v0.1.0 安装包") | Snow App `0.5.12` |
 | <img src="plugins/ffmpeg-tools/assets/icon.svg" width="18" height="18" alt=""> [FFmpeg 媒体工具](plugins/ffmpeg-tools/README.md) | MCP 工具 + Skill | `com.snow.ffmpeg-tools` | `0.3.1` | [ffmpeg-tools/v0.3.1](https://github.com/BaSui01/snow-plugins/releases/tag/ffmpeg-tools/v0.3.1 "FFmpeg 媒体工具 v0.3.1 安装包") | 未声明（工具插件契约需宿主支持） |
 | <img src="plugins/external-tool-renderer/assets/icon.svg" width="18" height="18" alt=""> [工具画廊](plugins/external-tool-renderer/README.md) | 工具卡渲染器 | `com.snow.external-tool-renderer` | `0.3.4` | [external-tool-renderer/v0.3.4](https://github.com/BaSui01/snow-plugins/releases/tag/external-tool-renderer/v0.3.4 "工具画廊 v0.3.4 安装包") | Snow App `0.4.24` + 工具卡插槽 |
+| <img src="plugins/translator/assets/icon.svg" width="18" height="18" alt=""> [翻译助手](plugins/translator/README.md) | 面板 + 常驻钩子 | `com.snow.translator` | `0.1.0` | `translator/v0.1.0`（待发布） | Snow App `0.6.0` + `rendererHooks` |
 
 发行版本、标签与安装包按插件独立管理；历史统一预发行标签 `v1.1.0-preview.1` 不是各插件当前版本的下载入口。
 

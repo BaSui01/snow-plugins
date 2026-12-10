@@ -103,6 +103,10 @@ def validate(directory, manifest):
     resources = [manifest.get("entry", "index.js"), *manifest.get("styles", []), *manifest.get("locales", {}).values()]
     contributions = manifest.get("contributions", {})
     resources += [item["entry"] for item in contributions.get("messageFooters", [])]
+    renderer_hooks = contributions.get("rendererHooks", [])
+    if renderer_hooks and manifest.get("renderMode") != "esm":
+        raise ValueError(f"Renderer hooks require esm: {directory.name}")
+    resources += [item.get("entry", manifest.get("entry", "index.js")) for item in renderer_hooks]
     renderers = contributions.get("toolCallRenderers", [])
     if renderers and (manifest.get("renderMode") != "esm" or "messages" not in manifest.get("privacy", {}).get("scopes", [])):
         raise ValueError(f"Tool call renderers require esm and messages privacy: {directory.name}")

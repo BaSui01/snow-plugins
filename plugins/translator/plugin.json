@@ -1,0 +1,69 @@
+{
+  "id": "com.snow.translator",
+  "name": {
+    "default": "Translator",
+    "en": "Translator",
+    "zh-CN": "翻译助手",
+    "zh-TW": "翻譯助手"
+  },
+  "description": {
+    "default": "Inline & panel translation for LLM thinking, Git commit tree, assistant replies, and sidebar titles using Google GTX + Edge cascade or custom/AI endpoints.",
+    "zh-CN": "基于 Google GTX + Edge 免费双路级联（可选自定义端点或 AI 模型）的翻译插件，原生支持 LLM 思考过程、Git 提交树、AI 回复、侧边栏标题及右侧快速翻译面板。",
+    "zh-TW": "基於 Google GTX + Edge 免費雙路級聯（可選自訂端點或 AI 模型）的翻譯外掛，原生支援 LLM 思考過程、Git 提交樹、AI 回覆、側邊欄標題與右側快速翻譯面板。"
+  },
+  "version": "0.1.0",
+  "author": "BaSui",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "kind": "plugin",
+  "renderMode": "esm",
+  "minAppVersion": "0.6.0",
+  "entry": "index.js",
+  "panels": [
+    {
+      "id": "translator",
+      "title": {
+        "default": "Translator",
+        "en": "Translator",
+        "zh-CN": "翻译助手",
+        "zh-TW": "翻譯助手"
+      },
+      "icon": "assets/icon.svg",
+      "chatInput": true,
+      "chatInputAction": "translateDraft",
+      "chatInputSettings": {
+        "defaultVisible": false,
+        "storageKey": "inputSettingsVisible"
+      },
+      "chatInputTitle": {
+        "default": "Translate draft",
+        "en": "Translate draft",
+        "zh-CN": "翻译草稿",
+        "zh-TW": "翻譯草稿"
+      }
+    }
+  ],
+  "contributions": {
+    "rendererHooks": [
+      {
+        "id": "inline-translator",
+        "entry": "runtime.js",
+        "exportName": "start"
+      }
+    ]
+  },
+  "styles": [
+    "style.css"
+  ],
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json",
+    "zh-TW": "locales/zh-TW.json"
+  },
+  "privacy": {
+    "scopes": [
+      "network"
+    ],
+    "note": "仅在启用翻译或主动触发翻译时，将待翻译文本发送至所选免费通道（Google GTX / Microsoft Edge）或经宿主 AI 接口转发至用户已选渠道模型；绝不读取或暴露渠道密钥，绝不自动发送聊天草稿，翻译缓存仅保存在插件私有存储。"
+  }
+}
